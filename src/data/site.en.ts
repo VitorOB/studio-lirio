@@ -5,14 +5,11 @@
 import { photo, sitePt, whatsappLink, type CarePackage, type Service, type SiteData } from "./site";
 
 const whatsappMessage = "Hi! I'd like to book an appointment at Studio Lírio.";
-const creatorMessage = "Hi! I saw the Studio Lírio demo website and I'd like a website like this for my salon.";
 
 export const siteEn: SiteData = {
   ...sitePt,
 
   contact: { ...sitePt.contact, whatsappMessage },
-
-  creatorLink: whatsappLink(creatorMessage, sitePt.contact.creatorWhatsapp),
 
   brand: {
     ...sitePt.brand,

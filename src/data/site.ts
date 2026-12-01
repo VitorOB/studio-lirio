@@ -15,11 +15,8 @@ export const contact = {
   instagram: "", // ex.: "https://www.instagram.com/studiolirio" — vazio = aparece como demonstrativo
   creatorName: "Vitor Otávio", // nome de quem criou o site (crédito do portfólio)
   creatorWhatsapp: "5531993628211", // número de quem criou o site, só números
+  creatorPortfolio: "https://portfolio.vitorotavio.workers.dev", // portfólio de quem criou o site (link do crédito no rodapé)
 };
-
-/** Mensagem que vai pronta para quem criou o site. */
-const creatorMessage =
-  "Olá! Vi o site demonstrativo do Studio Lírio e quero um site assim para o meu salão.";
 
 /**
  * Link do WhatsApp com a mensagem já escrita.
@@ -32,7 +29,8 @@ export function whatsappLink(message: string = contact.whatsappMessage, number =
   return digits ? `https://wa.me/${digits}?text=${text}` : `https://wa.me/?text=${text}`;
 }
 
-export const creatorLink = whatsappLink(creatorMessage, contact.creatorWhatsapp);
+/** Link do crédito no rodapé: o portfólio de quem criou o site. */
+export const creatorLink = contact.creatorPortfolio;
 
 /* ------------------------------------------------------------------ */
 /* Marca e navegação                                                   */

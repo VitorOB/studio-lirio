@@ -1,6 +1,5 @@
 import { useSite } from "../i18n/lang";
 import { DemoTag } from "../components/DemoTag";
-import { WhatsAppNote } from "../components/WhatsAppNote";
 
 export function Footer() {
   const { site, t } = useSite();
@@ -67,7 +66,7 @@ export function Footer() {
               className="inline-flex min-h-11 items-center font-medium text-wine underline underline-offset-4"
             >
               {t.talkToMe}
-              <WhatsAppNote />
+              <span className="sr-only"> {t.newTab}</span>
             </a>
           </p>
         </div>

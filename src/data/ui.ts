@@ -24,7 +24,7 @@ const pt = {
   footerNav: "Rodapé",
   demoCreatedBy: "Site demonstrativo criado por",
   wantSite: "— quer um site assim para o seu salão?",
-  talkToMe: "Fale comigo",
+  talkToMe: "Veja meu portfólio",
   /** Botão de idioma: mostra o idioma de destino. */
   langSwitch: { short: "EN", label: "View in English", target: "en" as Lang },
 };
@@ -51,7 +51,7 @@ const en: typeof pt = {
   footerNav: "Footer",
   demoCreatedBy: "Demo website created by",
   wantSite: "— want a website like this for your salon?",
-  talkToMe: "Talk to me",
+  talkToMe: "See my portfolio",
   langSwitch: { short: "PT", label: "Ver em português", target: "pt" },
 };
 
